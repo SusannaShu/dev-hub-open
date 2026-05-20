@@ -1,0 +1,22 @@
+{
+  "name": "antigravity-dev-hub",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Multi-source remote dev dashboard — Antigravity, Simulator, Terminal, Docker from your phone",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "dependencies": {
+    "compression": "^1.8.1",
+    "cookie-parser": "^1.4.7",
+    "dockerode": "^4.0.4",
+    "dotenv": "^16.4.7",
+    "express": "^4.18.2",
+    "node-pty": "^1.1.0",
+    "ws": "^8.18.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
